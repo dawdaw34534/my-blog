@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bilibili Clone Optimized</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= 顶部背景区（优化版） ================= -->
+<div class="top-bg">
+
+    <!-- 背景遮罩 -->
+    <div class="top-mask"></div>
+
+    <!-- 内容层 -->
+    <div class="top-container">
+
+        <header class="header">
+
+            <!-- 左：logo -->
+            <div class="logo">
+                bilibili
+            </div>
+
+            <!-- 中：导航 -->
+            <nav class="nav">
+                <a href="#">首页</a>
+                <a href="#">番剧</a>
+                <a href="#">直播</a>
+                <a href="#">游戏中心</a>
+                <a href="#">会员购</a>
+            </nav>
+
+            <!-- 中间搜索（重点） -->
+            <div class="search">
+                <input type="text" placeholder="自动控制原理题">
+            </div>
+
+            <!-- 右侧功能区（重点补齐） -->
+            <div class="actions">
+
+                <span>登录</span>
+                <span>大会员</span>
+                <span>消息</span>
+                <span>动态</span>
+                <span>收藏</span>
+                <span>历史</span>
+                <span>创作中心</span>
+
+                <button class="upload">投稿</button>
+
+            </div>
+
+        </header>
+
+    </div>
+</div>
+
+<!-- ================= tags（完整三栏结构） ================= -->
+<section class="tags">
+
+    <!-- ===== 左侧 ===== -->
+    <div class="tags-left">
+        <div class="tag-btn active">动态</div>
+        <div class="tag-btn hot">热门</div>
+    </div>
+
+    <!-- ===== 中间（主分类） ===== -->
+    <div class="tags-center">
+
+        <!-- 第一行 -->
+        <span>番剧</span>
+        <span>国创</span>
+        <span>综艺</span>
+        <span>动画</span>
+        <span>鬼畜</span>
+        <span>舞蹈</span>
+        <span>娱乐</span>
+        <span>科技</span>
+        <span>美食</span>
+        <span>汽车</span>
+        <span>运动</span>
+        <span>VLOG</span>
+
+        <!-- 第二行 -->
+        <span>电影</span>
+        <span>电视剧</span>
+        <span>纪录片</span>
+        <span>游戏</span>
+        <span>音乐</span>
+        <span>影视</span>
+        <span>知识</span>
+        <span>资讯</span>
+        <span>生活</span>
+        <span>时尚</span>
+        <span>动物圈</span>
+        <span>更多 ▾</span>
+
+    </div>
+
+    <!-- ===== 右侧功能区（新增） ===== -->
+    <div class="tags-right">
+
+        <a href="#">专栏</a>
+        <a href="#">活动</a>
+        <a href="#">社区中心</a>
+
+        <a href="#">直播</a>
+        <a href="#">课堂</a>
+        <a href="#">新歌热榜</a>
+
+    </div>
+
+</section>
+
+<!-- ================= 主体 ================= -->
+<main class="main">
+
+    <!-- ========== 左侧 Banner（轮播：完全不改你原逻辑） ========== -->
+    <div class="banner">
+
+        <!-- TODO：图片1 -->
+        <div class="banner-slide" style="background-image:url('https://i0.hdslb.com/bfs/banner/4320baafd2b954f6b328ba7185951cee3a2ad85e.png@976w_550h_!web-home-carousel-cover.avif')">
+            <div class="banner-text">
+                <h2>标题1（TODO）</h2>
+                <p>简介1</p>
+            </div>
+        </div>
+
+        <!-- TODO：图片2 -->
+        <div class="banner-slide" style="background-image:url('https://i0.hdslb.com/bfs/banner/8d2010cdd84d39ae1e62d5fefada5f09ab3ec3d9.png@976w_550h_!web-home-carousel-cover.avif')">
+            <div class="banner-text">
+                <h2>标题2（TODO）</h2>
+                <p>简介2</p>
+            </div>
+        </div>
+
+        <!-- TODO：图片3 -->
+        <div class="banner-slide" style="background-image:url('https://i0.hdslb.com/bfs/banner/efbab689bbd270b081fa2e086792b28e3c89ff34.png@976w_550h_!web-home-carousel-cover.avif')">
+            <div class="banner-text">
+                <h2>标题3（TODO）</h2>
+                <p>简介3</p>
+            </div>
+        </div>
+
+        <!-- TODO：图片4 -->
+        <div class="banner-slide" style="background-image:url('https://i0.hdslb.com/bfs/banner/b7583bd7163ac61526540ef3cde28dad3aa9d2fb.jpg@976w_550h_!web-home-carousel-cover.avif')">
+            <div class="banner-text">
+                <h2>洗澡（TODO）</h2>
+                <p>校园躲猫猫大赛！</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ========== 右侧视频区（优化结构） ========== -->
+    <div class="grid">
+
+        <!-- 视频卡片模板 -->
+        <div class="card">
+            <div class="thumb" style="background-image:url('https://i0.hdslb.com/bfs/archive/615305341d7044cf463b2d9e63c91b43be072818.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <div class="info">
+                <!-- TODO -->
+                <h3>暑假带15岁表妹出国玩了两周...原来这就叫青春期吗！？</h3>
+                <p>10.2万播放 · UP主</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="thumb" style="background-image:url('https://i0.hdslb.com/bfs/archive/20ab37c05e12d12f447ba90b421ed639eadcb6d2.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <div class="info">
+                <!-- TODO -->
+                <h3>我去到了国内唯一的男女混浴，人均裸泡？！实在尴尬。。。</h3>
+                <p>10.2万播放 · UP主</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="thumb" style="background-image:url('https://i0.hdslb.com/bfs/archive/5a40b2e440c6cf9937afd3c5e5ef95a965ee5bba.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <div class="info">
+                <!-- TODO -->
+                <h3>我去到了国内唯一的男女混浴，人均裸泡？！实在尴尬。。。</h3>
+                <p>10.2万播放 · UP主</p>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <div class="thumb" style="background-image:url('https://i0.hdslb.com/bfs/archive/b67f80568b4240ab64c6c6f58204ccbbd4976674.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <div class="info">
+                <h3>新高考太创新？一数一轮复习！开始！</h3>
+                <p>8.6万播放 · UP主</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="thumb" style="background-image:url('https://i1.hdslb.com/bfs/archive/bea15c8cd94bb7ce55678759b75100c3f172925a.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <div class="info">
+                <h3>今天体验的人生副本是：一辈子呆在县城不内卷平平淡淡的一生</h3>
+                <p>15.3万播放 · UP主</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="thumb" style="background-image:url('https://i0.hdslb.com/bfs/sycp/sanlian/image/04925f6f6db149abaaa7d63a341605fa.jpeg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <div class="info">
+                <h3>28考研破解版，暑假后升大三在校考研党人手一份</h3>
+                <p>21.4万播放 · UP主</p>
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+<!-- ================= 下方推荐区（优化重点3） ================= -->
+<section class="section-box">
+
+    <!-- TODO -->
+    <h2>推荐内容区</h2>
+
+    <!-- 第一行 -->
+    <div class="section-grid">
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('https://i0.hdslb.com/bfs/archive/6195e40b5cbe3941674e4fffaf3218408433d609.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <h3>这是真拼豆！也是真炸鸡</h3>
+            <p>这是真拼豆！也是真炸鸡</p>
+        </div>
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('https://i0.hdslb.com/bfs/archive/a6efce7bf64d83e1007d6f491da2e923dc3d746c.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <h3>大学禁止和课本谈恋爱！！</h3>
+            <p>这是真拼豆！也是真炸鸡</p>
+        </div>
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('https://i0.hdslb.com/bfs/archive/0765a1d14f74ed9d7aa73a876148013a36ceeff3.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <h3>日本人最不敢碰的50年，被它做进了游戏？</h3>
+            <p>这是真拼豆！也是真炸鸡</p>
+        </div>
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('https://i0.hdslb.com/bfs/archive/22163028ed21364eac47c0447f4af15268cc7808.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <h3>还是绷不住吗？</h3>
+            <p>这是真拼豆！也是真炸鸡</p>
+        </div>
+        <div class="section-card">
+            <div class="img" style="background-image:url('https://i0.hdslb.com/bfs/archive/22163028ed21364eac47c0447f4af15268cc7808.jpg@672w_378h_1c_!web-home-common-cover.avif')"></div>
+            <h3>标题5</h3>
+            <p>这是真拼豆！也是真炸鸡</p>
+        </div>
+
+    </div>
+
+    <!-- 第二行 -->
+    <div class="section-grid">
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('推荐5')"></div>
+            <p>标题5</p>
+        </div>
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('推荐6')"></div>
+            <p>标题6</p>
+        </div>
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('推荐7')"></div>
+            <p>标题7</p>
+        </div>
+
+        <div class="section-card">
+            <div class="img" style="background-image:url('推荐8')"></div>
+            <p>标题8</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
